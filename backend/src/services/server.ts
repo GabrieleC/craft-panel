@@ -204,6 +204,7 @@ export async function provision(uuid: string) {
         properties.set("rcon.port", String(server.rconPort));
         properties.set("online-mode", "false");
         properties.set("spawn-protection", "0");
+        properties.set("white-list", "false");
         if (server.seed) {
           properties.set("level-seed", server.seed);
         }
